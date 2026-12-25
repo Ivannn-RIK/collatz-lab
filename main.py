@@ -64,7 +64,7 @@ def self_test() -> None:
     assert syracuse_max(3) == 16
     assert syracuse_sequence(1) == [1]
     assert syracuse_max(1) == 1
-    print("Самопроверка пройдена.")
+    print("Самопроверка пройдена успешно!")
 
 
 def main() -> None:
